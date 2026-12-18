@@ -66,9 +66,9 @@ Supplementary data, including samples: <a href="https://doi.org/10.5281/zenodo.1
 ### Reviews and Policy Papers
 
 <ul>
-  <li>Global fits and the search for new physics: past, present and future, Sci.Bull. 71 (2026) 3765-3786, <a href="https://arxiv.org/abs/    2512.14109">arXiv:2512.14109</a> </li>
-  <li>Simple and statistically sound recommendations for analysing physical theories, Rept.Prog.Phys. 85 (2022) 5, 052201, <a href="https://arxiv.org/abs/2012.09874">arXiv:2012.09874</a> </li>
-  <li>GAMBIT and its Application in the Search for Physics Beyond the Standard Model, Progress in Particle and Nuclear Physics, 113 (2020) 103769, <a href="https://arxiv.org/abs/1912.04079">arXiv:1912.04079</a> </li>
+  <li>Global fits and the search for new physics: past, present and future, Sci.Bull. 71 (2026) 3765-3786, <a href="https://arxiv.org/abs/    2512.14109">arXiv:2512.14109</a>. </li>
+  <li>Simple and statistically sound recommendations for analysing physical theories, Rept.Prog.Phys. 85 (2022) 5, 052201, <a href="https://arxiv.org/abs/2012.09874">arXiv:2012.09874</a>. </li>
+  <li>GAMBIT and its Application in the Search for Physics Beyond the Standard Model, Progress in Particle and Nuclear Physics, 113 (2020) 103769, <a href="https://arxiv.org/abs/1912.04079">arXiv:1912.04079</a>. </li>
 </ul>
 <p>
 
@@ -88,6 +88,6 @@ Supplementary data, including samples: <a href="https://doi.org/10.5281/zenodo.3
 
 ### Outreach
 <ul>
-  <li>Many experiments, one picture: what global fits tell us about the search for new physics, <a href="https://ep-news.web.cern.ch/many-experiments-one-picture-what-global-fits-tell-us-about-the-search-for-new-physics/">The CERN EP Newsletter</a> (2026) </li>.
-  <li>When supercomputers go over to the dark side, <a href="https://iopscience.iop.org/article/10.1088/2058-7058/30/3/38/pdf">Physics World</a> (2017)</li>.
+  <li>Many experiments, one picture: what global fits tell us about the search for new physics, <a href="https://ep-news.web.cern.ch/many-experiments-one-picture-what-global-fits-tell-us-about-the-search-for-new-physics/">The CERN EP Newsletter</a> (2026). </li>
+  <li>When supercomputers go over to the dark side, <a href="https://iopscience.iop.org/article/10.1088/2058-7058/30/3/38/pdf">Physics World</a> (2017).</li>
 </ul>
