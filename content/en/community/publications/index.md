@@ -20,7 +20,7 @@ weight: 10
 ### Physics Analyses
 
 <ul>
-  <li>What has the LHC told us about the electroweakino sector of the Minimal Supersymmetric Standard Model?, <i>in review</i>, <a href="https://arxiv.org/abs/2609.12914">arXiv:2609.12914</a>.<br></li>
+  <li>What has the LHC told us about the electroweakino sector of the Minimal Supersymmetric Standard Model?, <i>in review</i>, <a href="https://arxiv.org/abs/2609.12914">arXiv:2609.12914</a>.<br>Supplementary data, including samples: <a href="https://doi.org/10.5281/zenodo.21935301"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.21935301.svg" alt="DOI"></a></li>
   <li>DAMA/LIBRA and dark matter: decisive tension or contrived cancellation, JCAP 08 (2026) 047, <a href="https://arxiv.org/abs/2510.05216">arXiv:2510.05216</a>.<br></li>
   <li>Global fit to the 2HDM with generic sources of flavour violation using GAMBIT, JHEP 11 (2024) 133, <a href="https://arxiv.org/abs/2410.10493">arXiv:2410.10493</a>.<br></li>
   <li>Resonant or asymmetric: The status of sub-GeV dark matter, JCAP 01 (2025) 053, <a href="https://arxiv.org/abs/2405.17548">arXiv:2405.17548</a>.<br>
@@ -87,5 +87,7 @@ Supplementary data, including samples: <a href="https://doi.org/10.5281/zenodo.3
 </li></ul>
 
 ### Outreach
-<li>Many experiments, one picture: what global fits tell us about the search for new physics, The CERN EP Newsletter (2026) <a href="https://ep-news.web.cern.ch/many-experiments-one-picture-what-global-fits-tell-us-about-the-search-for-new-physics/"></a> </li>
-<li>When supercomputers go over to the dark side, Physics World (2017) <a href="https://iopscience.iop.org/article/10.1088/2058-7058/30/3/38/pdf"></a> </li>
+<ul>
+  <li>Many experiments, one picture: what global fits tell us about the search for new physics, <a href="https://ep-news.web.cern.ch/many-experiments-one-picture-what-global-fits-tell-us-about-the-search-for-new-physics/">The CERN EP Newsletter</a> (2026) </li>.
+  <li>When supercomputers go over to the dark side, <a href="https://iopscience.iop.org/article/10.1088/2058-7058/30/3/38/pdf">Physics World</a> (2017)</li>.
+</ul>
